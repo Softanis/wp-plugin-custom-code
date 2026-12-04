@@ -1,0 +1,94 @@
+.softanis-cc-location .softanis-cc-location-value {
+	display: none;
+	margin-left: 10px;
+}
+
+.softanis-cc-conditions-builder {
+	border: 1px solid #dcdcde;
+	background: #fff;
+	padding: 12px;
+	max-width: 980px;
+}
+
+.softanis-cc-conditions-group {
+	padding: 10px;
+	border: 1px solid #dcdcde;
+	background: #f6f7f7;
+}
+
+.softanis-cc-conditions-or {
+	text-align: center;
+	margin: 10px 0;
+	color: #646970;
+	font-weight: 600;
+}
+
+.softanis-cc-condition-row {
+	display: flex;
+	gap: 10px;
+	align-items: center;
+	margin: 8px 0;
+	flex-wrap: wrap;
+}
+
+.softanis-cc-condition-row select,
+.softanis-cc-condition-row input[type="text"] {
+	min-width: 180px;
+}
+
+.softanis-cc-condition-row .button-link-delete {
+	color: #b32d2e;
+}
+
+.softanis-cc-condition-actions {
+	margin-top: 10px;
+}
+
+.softanis-cc-modal-overlay {
+	position: fixed;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.45);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 100000;
+}
+
+.softanis-cc-modal {
+	background: #fff;
+	border-radius: 8px;
+	width: min(520px, calc(100% - 32px));
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+	border: 1px solid #dcdcde;
+}
+
+.softanis-cc-modal-inner {
+	padding: 16px;
+}
+
+.softanis-cc-modal h2 {
+	margin: 0 0 8px;
+	font-size: 18px;
+}
+
+.softanis-cc-modal-message {
+	margin: 0 0 14px;
+	color: #50575e;
+}
+
+.softanis-cc-modal-actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: 8px;
+}
+
+.softanis-cc-modal-confirm.button-primary {
+	background: #b32d2e;
+	border-color: #b32d2e;
+}
+
+.softanis-cc-modal-confirm.button-primary:hover {
+	background: #8a2424;
+	border-color: #8a2424;
+}
+
